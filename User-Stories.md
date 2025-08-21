@@ -1,13 +1,13 @@
 ### User stories
 
-Código | Nombre | Descripción | Responsable
+Code | Name | Description | Responsible
 -- | -- | -- | --
 HU<<AAA>> | <<Nombre>> | <<Descripción>> | @usuario
 HU<<AAA>> | <<Nombre>> | <<Descripción>> | @usuario
 HU<<AAA>> | <<Nombre>> | <<Descripción>> | @usuario
 
 ### Review
-Criterio | Comentario | Realizado por
+Criteria | Comment | Made by
 -- | -- | --
 Forma | <<Comentario>> | @usuario
 Completo | <<Comentario>> | @usuario
