@@ -3,9 +3,9 @@
 ------------
 
 ### User Stories
-* User stories list
+* [User stories list](User-Stories)
 
 ------------
 
 ### Design
-* UML solution design
+* [UML solution design](UML-design)
