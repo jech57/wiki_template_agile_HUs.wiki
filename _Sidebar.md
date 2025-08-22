@@ -12,3 +12,7 @@
 
 ## Design
 [UML solution design](UML-design)
+
+------------
+
+## [Glosary](Glosary)
