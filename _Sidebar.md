@@ -5,7 +5,7 @@
 
 ## User Stories
 [User stories list](User-Stories)
-* [HU001: First User Storie](HU001:-First-User-Story)
+* [HU001: First User Storie](https://github.com/jech57/wiki_template_agile_HUs/wiki/HU001:-First-User-Story)
 * HU002: Second User Storie
 
 ------------
