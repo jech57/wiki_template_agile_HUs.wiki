@@ -1,5 +1,4 @@
 ## Conceptual Model
-
 [Diagram conceptual_model](Conceptual-Model)
 
 ------------
@@ -12,5 +11,4 @@
 ------------
 
 ## Design
-
 [UML solution design](UML-design)
