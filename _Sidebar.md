@@ -1,5 +1,5 @@
 ### Conceptual Model 
-* [Diagram conceptual_model](Conceptual-Model)
+[Diagram conceptual_model](Conceptual-Model)
 ------------
 
 ### User Stories
@@ -9,4 +9,4 @@
 ------------
 
 ### Design
-* [UML solution design](UML-design)
+[UML solution design](UML-design)
